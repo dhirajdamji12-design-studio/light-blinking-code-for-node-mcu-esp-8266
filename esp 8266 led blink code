@@ -1,0 +1,21 @@
+// Define the LED pin. 
+// Most NodeMCU boards have an onboard LED connected to GPIO2 (D4), 
+// which is defined as LED_BUILTIN in the ESP8266 core.
+const int ledPin = LED_BUILTIN; 
+
+void setup() {
+  // Initialize the LED pin as an output
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  // Turn the LED ON
+  // Note: On most NodeMCU modules, the onboard LED is active-LOW, 
+  // meaning LOW turns it ON and HIGH turns it OFF.
+  digitalWrite(ledPin, LOW);   
+  delay(1000);                 // Wait for 1 second (1000 ms)
+
+  // Turn the LED OFF
+  digitalWrite(ledPin, HIGH);  
+  delay(1000);                 // Wait for 1 second
+}
